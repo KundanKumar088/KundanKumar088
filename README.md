@@ -1,6 +1,28 @@
 # 💫 About Me:
-I’m a passionate Data Analyst who enjoys turning raw data into meaningful insights. I work with Python, SQL, and Power BI to analyze data, build dashboards, and support data-driven decisions. I’m always eager to learn, collaborate, and solve real-world problems using data.<br><br>🔍 Interests: Data Analytics, Business Intelligence, Data Visualization<br>🚀 Goal: Grow as a data professional and contribute to impactful projects<br>🤝 Open to: Collaboration, learning, and analytics opportunities
+I am an aspiring Data Scientist and Python Developer with a strong interest in building data-driven solutions and scalable applications. I enjoy transforming raw data into meaningful insights and developing efficient backend systems using Python.
+ 
+With a solid foundation in programming and analytical thinking, I have worked on projects involving data analysis, machine learning, and backend development. I am skilled in writing clean, efficient, and maintainable Python code, and I continuously explore new technologies to enhance my capabilities.
 
+💻 Programming & Development
+ 
+ Python 
+ Object-Oriented Programming (OOP) 
+ Data Structures & Algorithms 
+  Fast API / Flask
+ 
+📊 Data Science & Machine Learning
+ 
+ Data Analysis 
+ Data Cleaning & Preprocessing 
+ Machine Learning 
+ Pandas, NumPy 
+ Matplotlib, Seaborn 
+ Scikit-learn 
+ 
+🗄️ Database & Tools
+ 
+ SQL (MySQL / PostgreSQL) 
+ MongoDB (Basics)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kundan-kumar-43a006299) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kundankumar85140@gmail.com) 
